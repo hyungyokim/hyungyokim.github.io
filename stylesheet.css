@@ -184,9 +184,9 @@ span.highlight {
   body > table:first-of-type table:first-of-type td:first-child img {
     display: block;
     margin: 0 auto;
-    width: 160px !important;        /* same width & height */
-    height: 160px !important;
-    max-width: 160px !important;    /* cancel inline max-width:100% */
+    width: 220px !important;        /* same width & height */
+    height: 220px !important;
+    max-width: 220px !important;    /* cancel inline max-width:100% */
     aspect-ratio: 1 / 1;            /* belt-and-suspenders */
     border-radius: 50% !important;  /* circle */
     object-fit: cover !important;   /* fill the circle without distortion */
