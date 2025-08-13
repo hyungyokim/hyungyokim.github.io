@@ -161,3 +161,23 @@ span.highlight {
 
 /* Keep Jon’s title style */
 .paper-card .papertitle { display:inline-block; margin-bottom:2px; }
+
+.profile-container {
+  display: flex;
+  align-items: center;
+  gap: 20px; /* space between image and text */
+}
+
+/* Mobile override: stack text above image */
+@media (max-width: 768px) {
+  .profile-container {
+    flex-direction: column-reverse; /* put image below text */
+    align-items: center; /* center image horizontally */
+    text-align: center; /* optional: center text on mobile */
+  }
+
+  .profile-container img {
+    max-width: 150px; /* adjust image size for mobile */
+    height: auto;
+  }
+}
