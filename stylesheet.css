@@ -200,6 +200,7 @@ span.highlight {
   }
 
   .paper-card {
-    padding: 16px; /* increase from your current 12px */
+    padding: 18px 20px !important;   /* inner space between border and text */
+    box-sizing: border-box;          /* keep width sane when padding grows */
   }
 }
