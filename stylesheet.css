@@ -199,13 +199,7 @@ span.highlight {
     font-size: 28px;
   }
 
-  .paperlist {
-    padding-left: 12px;
-    padding-right: 12px;
-  }
-
-  /* Optional: make sure the table layout respects padding */
-  .paperlist > tbody > tr > td {
-    box-sizing: border-box;
+  .paper-card {
+    padding: 16px; /* increase from your current 12px */
   }
 }
