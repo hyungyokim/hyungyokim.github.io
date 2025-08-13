@@ -187,10 +187,6 @@ span.highlight {
     object-fit: cover !important;   /* fill the circle without distortion */
   }
 
-  /* Center the text + links under the image */
-  body > table:first-of-type table:first-of-type td p {
-    text-align: center !important;
-  }
 
   /* Optional: slightly tighter heading on mobile */
   .name {
