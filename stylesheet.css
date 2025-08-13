@@ -198,4 +198,14 @@ span.highlight {
     margin: 8px 0 16px;
     font-size: 28px;
   }
+
+  .paperlist {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  /* Optional: make sure the table layout respects padding */
+  .paperlist > tbody > tr > td {
+    box-sizing: border-box;
+  }
 }
