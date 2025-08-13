@@ -176,13 +176,15 @@ span.highlight {
   }
 
   /* Center/size the profile image on mobile */
-  body > table:first-of-type table:first-of-type td img {
+  body > table:first-of-type table:first-of-type td:first-child img {
     display: block;
     margin: 0 auto;
-    width: 140px;
-    height: 140px;
-    object-fit: cover;
-    border-radius: 50%;
+    width: 140px !important;        /* same width & height */
+    height: 140px !important;
+    max-width: 140px !important;    /* cancel inline max-width:100% */
+    aspect-ratio: 1 / 1;            /* belt-and-suspenders */
+    border-radius: 50% !important;  /* circle */
+    object-fit: cover !important;   /* fill the circle without distortion */
   }
 
   /* Center the text + links under the image */
