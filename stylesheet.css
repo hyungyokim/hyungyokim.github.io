@@ -175,6 +175,11 @@ span.highlight {
     padding: 12px 0 !important;
   }
 
+  body > table:first-of-type table:first-of-type td:nth-child(2) {
+    padding-left: 2.5% !important;
+    padding-right: 2.5% !important;
+  }
+
   /* Center/size the profile image on mobile */
   body > table:first-of-type table:first-of-type td:first-child img {
     display: block;
