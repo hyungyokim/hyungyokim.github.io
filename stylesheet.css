@@ -162,22 +162,37 @@ span.highlight {
 /* Keep Jon’s title style */
 .paper-card .papertitle { display:inline-block; margin-bottom:2px; }
 
-.profile-container {
-  display: flex;
-  align-items: center;
-  gap: 20px; /* space between image and text */
-}
-
-/* Mobile override: stack text above image */
+/* Mobile-only: stack profile image first, then text */
 @media (max-width: 768px) {
-  .profile-container {
-    flex-direction: column-reverse; /* put image below text */
-    align-items: center; /* center image horizontally */
-    text-align: center; /* optional: center text on mobile */
+  /* Target ONLY the top profile table (your first inner table) */
+  body > table:first-of-type table:first-of-type tr {
+    display: block;
+  }
+  body > table:first-of-type table:first-of-type td {
+    display: block;
+    width: 100% !important;
+    max-width: 100% !important;
+    padding: 12px 0 !important;
   }
 
-  .profile-container img {
-    max-width: 150px; /* adjust image size for mobile */
-    height: auto;
+  /* Center/size the profile image on mobile */
+  body > table:first-of-type table:first-of-type td img {
+    display: block;
+    margin: 0 auto;
+    width: 140px;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 50%;
+  }
+
+  /* Center the text + links under the image */
+  body > table:first-of-type table:first-of-type td p {
+    text-align: center !important;
+  }
+
+  /* Optional: slightly tighter heading on mobile */
+  .name {
+    margin: 8px 0 16px;
+    font-size: 28px;
   }
 }
