@@ -143,3 +143,18 @@ span.highlight {
     display: inline-block;
     border-radius: 10px;
 }
+
+.year-header {
+  background: #f3f3f3;
+  border: 1px solid #e6e6e6;
+  border-radius: 6px;
+  padding: 10px 12px;
+}
+
+.paper-card {
+  border: 1px solid #e6e6e6;
+  border-radius: 6px;
+  padding: 12px;
+}
+
+.paper-card .papertitle { display: inline-block; margin-bottom: 2px; }
