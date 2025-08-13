@@ -199,8 +199,8 @@ span.highlight {
     font-size: 28px;
   }
 
-  .paper-card {
-    padding: 18px 20px !important;   /* inner space between border and text */
-    box-sizing: border-box;          /* keep width sane when padding grows */
+  table.paperlist > tbody > tr > td.paper-card {
+    padding: 18px 20px !important;   /* space between border and text */
+    box-sizing: border-box;
   }
 }
