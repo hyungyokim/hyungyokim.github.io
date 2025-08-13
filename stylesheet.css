@@ -208,4 +208,10 @@ span.highlight {
     padding: 12px 12px !important;
     box-sizing: border-box;
   }
+
+  body > table:first-of-type table:first-of-type td:nth-child(2) {
+    padding-left: 2.5% !important;
+    padding-right: 2.5% !important;
+    box-sizing: border-box;
+  }
 }
