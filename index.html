@@ -21,9 +21,17 @@
     <style>
       .pub-badge {
         height: 20px;
+        width: auto;
         vertical-align: middle;
         margin-right: 4px;
         margin-top: 4px;
+      }
+      @media screen and (max-width: 600px) {
+        .pub-badge {
+          height: 14px;
+          margin-right: 2px;
+          margin-top: 3px;
+        }
       }
       .award-badge {
         display: inline-block;
@@ -121,7 +129,6 @@
       <!-- 2025 year bar -->
       <tr><td class="year-header"><h3 style="margin:0;">2025</h3></td></tr>
 
-      <!-- Paper -->
       <tr>
         <td class="paper-card">
           <a href="https://ieeexplore.ieee.org/abstract/document/11189861"><span class="papertitle">
@@ -180,7 +187,6 @@
         </td>
       </tr>
 
-      <!-- Next year -->
       <tr><td class="year-header"><h3 style="margin:0;">2024</h3></td></tr>
       <tr>
         <td class="paper-card">
@@ -202,8 +208,6 @@
           <em>IEEE International Symposium on High-Performance Computer Architecture (HPCA)</em>
         </td>
       </tr>
-
-	  
 
     </tbody></table>
   </td></tr>
