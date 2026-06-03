@@ -14,40 +14,58 @@
     <meta property="og:description" content="Ph.D. candidate in Electrical and Computer Engineering at the University of Illinois Urbana-Champaign (UIUC).">
     <meta property="og:url" content="https://hyungyokim.github.io/">
     <link rel="shortcut icon" href="images/favicon/uiuc_icon.ico" type="image/x-icon">
-    <link rel="stylesheet" type="text/css" href="stylesheet.css?v=202602230243">
+    <link rel="stylesheet" type="text/css" href="stylesheet.css?v=202602230239">
     <link rel="icon" href="https://hyungyokim.github.io/images/favicon/uiuc_icon_32.ico" type="image/x-icon">
     <meta name="keywords" content="김현교, Hyungyo Kim, UIUC, Electrical and Computer Engineering, AI Systems, Large Language Models">
 
     <style>
-      /* Artifact evaluation badges.
-         !important prevents mobile img rules from stretching badges. */
+      /*
+        Artifact evaluation badges.
+
+        These use background-image on spans instead of <img>.
+        This prevents mobile CSS rules such as img { width: 100%; }
+        from stretching the ACM badges on phones.
+      */
       .artifact-badges {
         display: inline-flex;
         flex-wrap: wrap;
         align-items: center;
-        gap: 4px;
-        margin-top: 4px;
+        gap: 5px;
+        margin-top: 5px;
       }
 
-      .paper-card img.pub-badge {
-        height: 22px !important;
-        width: auto !important;
-        max-width: none !important;
-        min-width: 0 !important;
-        object-fit: contain;
+      .artifact-badge {
+        display: inline-block;
+        width: 34px;
+        height: 34px;
+        background-size: contain;
+        background-repeat: no-repeat;
+        background-position: center;
         vertical-align: middle;
+        flex: 0 0 auto;
+      }
+
+      .artifact-available {
+        background-image: url("images/artifact_available.png");
+      }
+
+      .artifact-evaluated {
+        background-image: url("images/artifact_evaluated.png");
+      }
+
+      .artifact-reproduced {
+        background-image: url("images/artifact_reproduced.png");
       }
 
       @media screen and (max-width: 600px) {
-        .paper-card img.pub-badge {
-          height: 12px !important;
-          width: auto !important;
-          max-width: 54px !important;
+        .artifact-badge {
+          width: 24px;
+          height: 24px;
         }
 
         .artifact-badges {
-          gap: 2px;
-          margin-top: 3px;
+          gap: 3px;
+          margin-top: 4px;
         }
       }
 
@@ -107,7 +125,6 @@
             </tr>
           </tbody></table>
 
-		 <!-- Research (aligned) -->
 <table class="section"><tbody>
   <tr><td>
     <h2>Research</h2>
@@ -117,7 +134,6 @@
   </td></tr>
 </tbody></table>
 
-<!-- Publications list wrapped in the same padded container so it lines up -->
 <table class="section"><tbody>
   <tr><td>
 	<h2>Selected Publications</h2>
@@ -132,18 +148,16 @@
           </span></a><br>
           <strong>Hyungyo Kim<sup>†</sup></strong>, Qirong Xia<sup>†</sup>, Jinghan Huang, Nachuan Wang, Jung Ho Ahn, Younjoo Lee, Wajdi K Feghali, Ren Wang, Nam Sung Kim<br>
           <em>IEEE International Symposium on High-Performance Computer Architecture (HPCA)</em><br>
-          <span class="artifact-badges">
-            <img class="pub-badge" src="images/artifact_available.png" alt="Artifact Available badge">
-            <img class="pub-badge" src="images/artifact_evaluated.png" alt="Artifact Evaluated badge">
-            <img class="pub-badge" src="images/artifact_reproduced.png" alt="Artifact Reproduced badge">
+          <span class="artifact-badges" aria-label="Artifacts Available, Artifacts Evaluated, Results Reproduced">
+            <span class="artifact-badge artifact-available" title="Artifacts Available"></span>
+            <span class="artifact-badge artifact-evaluated" title="Artifacts Evaluated"></span>
+            <span class="artifact-badge artifact-reproduced" title="Results Reproduced"></span>
           </span>
         </td>
       </tr>
 	
-      <!-- 2025 year bar -->
       <tr><td class="year-header"><h3 style="margin:0;">2025</h3></td></tr>
 
-      <!-- Paper -->
       <tr>
         <td class="paper-card">
           <a href="https://ieeexplore.ieee.org/abstract/document/11189861"><span class="papertitle">
@@ -153,6 +167,7 @@
           <em>IEEE Embedded Systems Letters (ESL) </em>
         </td>
       </tr>
+
       <tr>
         <td class="paper-card">
           <a href="https://arxiv.org/abs/2507.15465"><span class="papertitle">
@@ -170,9 +185,9 @@
           </span></a><br>
           Jinghan Huang, <strong>Hyungyo Kim</strong>, Nachuan Wang, Jaeyoung Kang, Hrishi Shah, Eun Kyung Lee, Minjia Zhang, Fan Lai, Nam Sung Kim<br>
           <em>IEEE/ACM International Symposium on Microarchitecture (MICRO)</em><br>
-          <span class="artifact-badges">
-            <img class="pub-badge" src="images/artifact_available.png" alt="Artifact Available badge">
-            <img class="pub-badge" src="images/artifact_evaluated.png" alt="Artifact Evaluated badge">
+          <span class="artifact-badges" aria-label="Artifacts Available, Artifacts Evaluated">
+            <span class="artifact-badge artifact-available" title="Artifacts Available"></span>
+            <span class="artifact-badge artifact-evaluated" title="Artifacts Evaluated"></span>
           </span>
         </td>
       </tr>
@@ -194,15 +209,14 @@
           </span></a><br>
           <strong>Hyungyo Kim</strong>, Nachuan Wang, Qirong Xia, Jinghan Huang, Amir Yazdanbaksh, Nam Sung Kim<br>
           <em>IEEE International Symposium on Computer Architecture (ISCA)</em><br>
-          <span class="artifact-badges">
-            <img class="pub-badge" src="images/artifact_available.png" alt="Artifact Available badge">
-            <img class="pub-badge" src="images/artifact_evaluated.png" alt="Artifact Evaluated badge">
-            <img class="pub-badge" src="images/artifact_reproduced.png" alt="Artifact Reproduced badge">
+          <span class="artifact-badges" aria-label="Artifacts Available, Artifacts Evaluated, Results Reproduced">
+            <span class="artifact-badge artifact-available" title="Artifacts Available"></span>
+            <span class="artifact-badge artifact-evaluated" title="Artifacts Evaluated"></span>
+            <span class="artifact-badge artifact-reproduced" title="Results Reproduced"></span>
           </span>
         </td>
       </tr>
 
-      <!-- Next year -->
       <tr><td class="year-header"><h3 style="margin:0;">2024</h3></td></tr>
       <tr>
         <td class="paper-card">
@@ -228,5 +242,8 @@
     </tbody></table>
   </td></tr>
 </tbody></table>
+        </td>
+      </tr>
+    </tbody></table>
   </body>
 </html>
